@@ -103,6 +103,30 @@ function App() {
             </article>
           </div>
         </section>
+        <section className="why-wanzi" id="why-wanzi">
+          <span className="eyebrow">¿POR QUÉ WANZI?</span>
+          <h2>Tecnología pensada para resultados reales.</h2>
+
+          <div className="why-grid">
+            <article className="why-card">
+              <span>01</span>
+              <h3>Soluciones a medida</h3>
+              <p>No usamos plantillas genéricas. Cada agente y automatización se adapta a cómo trabaja tu negocio.</p>
+            </article>
+
+            <article className="why-card">
+              <span>02</span>
+              <h3>Enfoque práctico</h3>
+              <p>Automatizamos tareas repetitivas para que tu equipo ahorre tiempo y se concentre en crecer.</p>
+            </article>
+
+            <article className="why-card">
+              <span>03</span>
+              <h3>Escalable desde el día uno</h3>
+              <p>Construimos sistemas preparados para sumar nuevas herramientas y acompañar el crecimiento de tu empresa.</p>
+            </article>
+          </div>
+        </section>
       </main>
 
       <footer id="contact">
