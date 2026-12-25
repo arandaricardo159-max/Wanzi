@@ -1,4 +1,5 @@
 import './App.css';
+
 function App() {
   return (
     <div className="website">
@@ -7,13 +8,13 @@ function App() {
         <a href="#" className="logo">WANZI<span>.</span></a>
 
         <nav>
-          <a href="#services">Services</a>
-          <a href="#about">About us</a>
-          <a href="#contact">Contact</a>
+          <a href="#services">Servicios</a>
+          <a href="#about">Nosotros</a>
+          <a href="#contact">Contacto</a>
         </nav>
 
         <a href="#contact" className="nav-button">
-          Let's talk ↗
+          Hablemos ↗
         </a>
       </header>
 
@@ -22,26 +23,26 @@ function App() {
           <div className="hero-content">
 
             <span className="eyebrow">
-              AI TECHNOLOGY & AUTOMATION
+              TECNOLOGÍA DE IA Y AUTOMATIZACIÓN
             </span>
 
             <h1>
-              Make your business
-              <span> work smarter.</span>
+              Haz que tu negocio
+              <span> trabaje de forma más inteligente.</span>
             </h1>
 
             <p>
-              We build intelligent AI agents, chatbots and
-              automation systems that help businesses grow.
+              Creamos agentes de IA inteligentes, chatbots y
+              sistemas de automatización que ayudan a las empresas a crecer.
             </p>
 
             <div className="hero-actions">
               <a href="#services" className="primary-button">
-                Explore solutions ↗
+                Explorar soluciones ↗
               </a>
 
               <a href="#about" className="secondary-button">
-                Discover WANZI
+                Descubre WANZI
               </a>
             </div>
 
@@ -55,30 +56,31 @@ function App() {
         </section>
 
         <section className="services" id="services">
-          <span className="eyebrow">WHAT WE DO</span>
-          <h2>Technology built for your business.</h2>
+          <span className="eyebrow">QUÉ HACEMOS</span>
+          <h2>Tecnología diseñada para tu negocio.</h2>
 
           <div className="service-grid">
             <article className="service-card">
               <span>01</span>
-              <h3>AI Agents</h3>
-              <p>Intelligent assistants that perform real tasks.</p>
+              <h3>Agentes de IA</h3>
+              <p>Asistentes inteligentes que ejecutan tareas reales.</p>
             </article>
 
             <article className="service-card">
               <span>02</span>
-              <h3>AI Chatbots</h3>
-              <p>Automated customer support and conversations.</p>
+              <h3>Chatbots de IA</h3>
+              <p>Atención al cliente y conversaciones automatizadas.</p>
             </article>
 
             <article className="service-card">
               <span>03</span>
-              <h3>Automation</h3>
-              <p>Connected systems that simplify daily operations.</p>
+              <h3>Automatización</h3>
+              <p>Sistemas conectados que simplifican tus operaciones diarias.</p>
             </article>
           </div>
         </section>
-                <section className="process" id="process">
+
+        <section className="process" id="process">
           <span className="eyebrow">NUESTRO PROCESO</span>
 
           <h2>De la idea a la automatización.</h2>
@@ -103,6 +105,7 @@ function App() {
             </article>
           </div>
         </section>
+
         <section className="why-wanzi" id="why-wanzi">
           <span className="eyebrow">¿POR QUÉ WANZI?</span>
           <h2>Tecnología pensada para resultados reales.</h2>
@@ -131,7 +134,7 @@ function App() {
 
       <footer id="contact">
         <span>WANZI © 2026</span>
-        <span>BUILD SMARTER. AUTOMATE MORE.</span>
+        <span>CONSTRUYE MÁS INTELIGENTE. AUTOMATIZA MÁS.</span>
       </footer>
 
     </div>
@@ -139,4 +142,3 @@ function App() {
 }
 
 export default App;
-
