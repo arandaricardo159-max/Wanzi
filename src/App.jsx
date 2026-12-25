@@ -1,0 +1,118 @@
+import './App.css';
+function App() {
+  return (
+    <div className="website">
+
+      <header className="navbar">
+        <a href="#" className="logo">WANZI<span>.</span></a>
+
+        <nav>
+          <a href="#services">Services</a>
+          <a href="#about">About us</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#contact" className="nav-button">
+          Let's talk ↗
+        </a>
+      </header>
+
+      <main>
+        <section className="hero" id="about">
+          <div className="hero-content">
+
+            <span className="eyebrow">
+              AI TECHNOLOGY & AUTOMATION
+            </span>
+
+            <h1>
+              Make your business
+              <span> work smarter.</span>
+            </h1>
+
+            <p>
+              We build intelligent AI agents, chatbots and
+              automation systems that help businesses grow.
+            </p>
+
+            <div className="hero-actions">
+              <a href="#services" className="primary-button">
+                Explore solutions ↗
+              </a>
+
+              <a href="#about" className="secondary-button">
+                Discover WANZI
+              </a>
+            </div>
+
+          </div>
+
+          <div className="hero-decoration">
+            <div className="orbit orbit-one"></div>
+            <div className="orbit orbit-two"></div>
+            <div className="core">W</div>
+          </div>
+        </section>
+
+        <section className="services" id="services">
+          <span className="eyebrow">WHAT WE DO</span>
+          <h2>Technology built for your business.</h2>
+
+          <div className="service-grid">
+            <article className="service-card">
+              <span>01</span>
+              <h3>AI Agents</h3>
+              <p>Intelligent assistants that perform real tasks.</p>
+            </article>
+
+            <article className="service-card">
+              <span>02</span>
+              <h3>AI Chatbots</h3>
+              <p>Automated customer support and conversations.</p>
+            </article>
+
+            <article className="service-card">
+              <span>03</span>
+              <h3>Automation</h3>
+              <p>Connected systems that simplify daily operations.</p>
+            </article>
+          </div>
+        </section>
+                <section className="process" id="process">
+          <span className="eyebrow">NUESTRO PROCESO</span>
+
+          <h2>De la idea a la automatización.</h2>
+
+          <div className="process-grid">
+            <article className="process-card">
+              <span>01 / ANÁLISIS</span>
+              <h3>Entendemos tu negocio.</h3>
+              <p>Analizamos tus procesos para detectar oportunidades de mejora y automatización.</p>
+            </article>
+
+            <article className="process-card">
+              <span>02 / DESARROLLO</span>
+              <h3>Diseñamos la solución.</h3>
+              <p>Construimos agentes de IA, chatbots y sistemas adaptados a tus necesidades.</p>
+            </article>
+
+            <article className="process-card">
+              <span>03 / IMPLEMENTACIÓN</span>
+              <h3>Conectamos y optimizamos.</h3>
+              <p>Integramos la tecnología a tu operación y mejoramos su funcionamiento.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer id="contact">
+        <span>WANZI © 2026</span>
+        <span>BUILD SMARTER. AUTOMATE MORE.</span>
+      </footer>
+
+    </div>
+  );
+}
+
+export default App;
+
