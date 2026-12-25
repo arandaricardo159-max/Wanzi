@@ -130,9 +130,34 @@ function App() {
             </article>
           </div>
         </section>
+        <section className="contact" id="contact">
+          <span className="eyebrow">CONTACTO</span>
+          <h2>¿Listo para automatizar tu negocio?</h2>
+          <p className="contact-text">
+            Contanos qué procesos querés mejorar y te ayudamos a encontrar la mejor solución con IA.
+          </p>
+
+          <div className="contact-actions">
+            <a
+              href="https://wa.me/5491165803661?text=Hola%20WANZI%2C%20quiero%20consultar%20por%20automatizaci%C3%B3n%20e%20IA"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="primary-button"
+            >
+              Escribinos por WhatsApp ↗
+            </a>
+
+            <a
+              href="mailto:hola@wanzi.com"
+              className="secondary-button"
+            >
+              Enviar un correo
+            </a>
+          </div>
+        </section>
       </main>
 
-      <footer id="contact">
+      <footer>
         <span>WANZI © 2026</span>
         <span>CONSTRUYE MÁS INTELIGENTE. AUTOMATIZA MÁS.</span>
       </footer>
