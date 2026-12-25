@@ -411,3 +411,103 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+/* Efecto 3D Anillos de Saturno - WANZI */
+.hero-decoration {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+
+.core {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 30% 30%, #2d321c 0%, #101014 70%);
+  border: 2px solid #D7FF43;
+  color: #D7FF43;
+  box-shadow:
+    0 0 40px rgba(215, 255, 67, 0.35),
+    inset 0 0 25px rgba(215, 255, 67, 0.22),
+    0 25px 55px rgba(0, 0, 0, 0.85);
+  text-shadow: 0 0 18px rgba(215, 255, 67, 0.75);
+  animation: coreFloat 4s ease-in-out infinite;
+}
+
+.orbit {
+  position: absolute;
+  border-radius: 50%;
+  transform-style: preserve-3d;
+}
+
+/* Anillo principal estilo Saturno */
+.orbit-one {
+  border: 2px solid rgba(215, 255, 67, 0.7);
+  border-top-color: #D7FF43;
+  border-bottom-color: rgba(215, 255, 67, 0.15);
+  box-shadow:
+    0 0 22px rgba(215, 255, 67, 0.25),
+    inset 0 0 14px rgba(215, 255, 67, 0.15);
+  animation: saturnRingOne 6s linear infinite;
+}
+
+/* Segundo anillo más inclinado y sutil */
+.orbit-two {
+  border: 1.5px solid rgba(243, 243, 240, 0.45);
+  border-left-color: #D7FF43;
+  border-right-color: rgba(243, 243, 240, 0.1);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  animation: saturnRingTwo 9s linear infinite reverse;
+}
+
+/* Puntito brillante ("satélite") orbitando en el anillo */
+.orbit-one::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background: #D7FF43;
+  border-radius: 50%;
+  box-shadow: 0 0 16px #D7FF43, 0 0 30px #D7FF43;
+  transform: translateX(-50%);
+}
+
+/* Animaciones en eje inclinado tipo Saturno */
+@keyframes saturnRingOne {
+  0% {
+    transform: rotateX(72deg) rotateY(-18deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(72deg) rotateY(-18deg) rotateZ(360deg);
+  }
+}
+
+@keyframes saturnRingTwo {
+  0% {
+    transform: rotateX(72deg) rotateY(22deg) rotateZ(0deg) scale(1.18);
+  }
+  100% {
+    transform: rotateX(72deg) rotateY(22deg) rotateZ(360deg) scale(1.18);
+  }
+}
+
+@keyframes coreFloat {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    box-shadow:
+      0 0 35px rgba(215, 255, 67, 0.35),
+      inset 0 0 25px rgba(215, 255, 67, 0.2);
+  }
+  50% {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow:
+      0 0 55px rgba(215, 255, 67, 0.55),
+      inset 0 0 30px rgba(215, 255, 67, 0.3);
+  }
+}
